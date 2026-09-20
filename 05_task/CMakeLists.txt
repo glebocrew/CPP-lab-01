@@ -1,5 +1,6 @@
 set(SOURCES
         main.cpp
+        task1.h
         # other .cpp files for the task
 )
 

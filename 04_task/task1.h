@@ -1,10 +1,9 @@
 #pragma once
 
-#include <iostream>
 #include <cstdint>
 #include <chrono>
 
-inline std::chrono::duration<double> checkDivisionMaths_signed() {
+inline double checkDivisionMaths_signed() {
     volatile int32_t x = 100000001;
 
     auto start = std::chrono::high_resolution_clock::now();
@@ -15,12 +14,12 @@ inline std::chrono::duration<double> checkDivisionMaths_signed() {
     }
 
     auto stop = std::chrono::high_resolution_clock::now();
-    auto duration = std::chrono::duration<double, std::micro>(stop - start);
+    auto duration = std::chrono::duration<double, std::micro>(stop - start).count();
 
     return duration;
 }
 
-inline std::chrono::duration<double> checkDivisionMaths_unsigned() {
+inline double checkDivisionMaths_unsigned() {
     volatile uint32_t x = 100000001;
 
     auto start = std::chrono::high_resolution_clock::now();
@@ -31,12 +30,12 @@ inline std::chrono::duration<double> checkDivisionMaths_unsigned() {
     }
 
     auto stop = std::chrono::high_resolution_clock::now();
-    auto duration = std::chrono::duration<double, std::micro>(stop - start);
+    auto duration = std::chrono::duration<double, std::micro>(stop - start).count();
 
     return duration;
 }
 
-inline std::chrono::duration<double> checkDivisionLogic_signed() {
+inline double checkDivisionLogic_signed() {
     volatile int32_t x = 100000001;
 
     auto start = std::chrono::high_resolution_clock::now();
@@ -47,12 +46,12 @@ inline std::chrono::duration<double> checkDivisionLogic_signed() {
     }
 
     auto stop = std::chrono::high_resolution_clock::now();
-    auto duration = std::chrono::duration<double, std::micro>(stop - start);
+    auto duration = std::chrono::duration<double, std::micro>(stop - start).count();
 
     return duration;
 }
 
-inline std::chrono::duration<double> checkDivisionLogic_unsigned() {
+inline double checkDivisionLogic_unsigned() {
     volatile uint32_t x = 100000001;
 
     auto start = std::chrono::high_resolution_clock::now();
@@ -63,12 +62,12 @@ inline std::chrono::duration<double> checkDivisionLogic_unsigned() {
     }
 
     auto stop = std::chrono::high_resolution_clock::now();
-    auto duration = std::chrono::duration<double, std::micro>(stop - start);
+    auto duration = std::chrono::duration<double, std::micro>(stop - start).count();
 
     return duration;
 }
 
-inline std::chrono::duration<double> checkMultiMaths_signed() {
+inline double checkMultiMaths_signed() {
     volatile int32_t x = 100000001;
 
     auto start = std::chrono::high_resolution_clock::now();
@@ -79,12 +78,12 @@ inline std::chrono::duration<double> checkMultiMaths_signed() {
     }
 
     auto stop = std::chrono::high_resolution_clock::now();
-    auto duration = std::chrono::duration<double, std::micro>(stop - start);
+    auto duration = std::chrono::duration<double, std::micro>(stop - start).count();
 
     return duration;
 }
 
-inline std::chrono::duration<double> checkMultiMaths_unsigned() {
+inline double checkMultiMaths_unsigned() {
     volatile uint32_t x = 100000001;
 
     auto start = std::chrono::high_resolution_clock::now();
@@ -95,12 +94,12 @@ inline std::chrono::duration<double> checkMultiMaths_unsigned() {
     }
 
     auto stop = std::chrono::high_resolution_clock::now();
-    auto duration = std::chrono::duration<double, std::micro>(stop - start);
+    auto duration = std::chrono::duration<double, std::micro>(stop - start).count();
 
     return duration;
 }
 
-inline std::chrono::duration<double> checkMultiLogic_signed() {
+inline double checkMultiLogic_signed() {
     volatile int32_t x = 100000001;
 
     auto start = std::chrono::high_resolution_clock::now();
@@ -111,12 +110,12 @@ inline std::chrono::duration<double> checkMultiLogic_signed() {
     }
 
     auto stop = std::chrono::high_resolution_clock::now();
-    auto duration = std::chrono::duration<double, std::micro>(stop - start);
+    auto duration = std::chrono::duration<double, std::micro>(stop - start).count();
 
     return duration;
 }
 
-inline std::chrono::duration<double> checkMultiLogic_unsigned() {
+inline double checkMultiLogic_unsigned() {
     volatile uint32_t x = 100000001;
 
     auto start = std::chrono::high_resolution_clock::now();
@@ -127,12 +126,12 @@ inline std::chrono::duration<double> checkMultiLogic_unsigned() {
     }
 
     auto stop = std::chrono::high_resolution_clock::now();
-    auto duration = std::chrono::duration<double, std::micro>(stop - start);
+    auto duration = std::chrono::duration<double, std::micro>(stop - start).count();
 
     return duration;
 }
 
-inline std::chrono::duration<double> checkFullDivMaths_signed() {
+inline double checkFullDivMaths_signed() {
     volatile int32_t x = 100000001;
 
     auto start = std::chrono::high_resolution_clock::now();
@@ -143,12 +142,12 @@ inline std::chrono::duration<double> checkFullDivMaths_signed() {
     }
 
     auto stop = std::chrono::high_resolution_clock::now();
-    auto duration = std::chrono::duration<double, std::micro>(stop - start);
+    auto duration = std::chrono::duration<double, std::micro>(stop - start).count();
 
     return duration;
 }
 
-inline std::chrono::duration<double> checkFullDivMaths_unsigned() {
+inline double checkFullDivMaths_unsigned() {
     volatile uint32_t x = 100000001;
 
     auto start = std::chrono::high_resolution_clock::now();
@@ -159,12 +158,12 @@ inline std::chrono::duration<double> checkFullDivMaths_unsigned() {
     }
 
     auto stop = std::chrono::high_resolution_clock::now();
-    auto duration = std::chrono::duration<double, std::micro>(stop - start);
+    auto duration = std::chrono::duration<double, std::micro>(stop - start).count();
 
     return duration;
 }
 
-inline std::chrono::duration<double> checkFullDivLogic_signed() {
+inline double checkFullDivLogic_signed() {
     volatile int32_t x = 100000001;
 
     auto start = std::chrono::high_resolution_clock::now();
@@ -175,12 +174,12 @@ inline std::chrono::duration<double> checkFullDivLogic_signed() {
     }
 
     auto stop = std::chrono::high_resolution_clock::now();
-    auto duration = std::chrono::duration<double, std::micro>(stop - start);
+    auto duration = std::chrono::duration<double, std::micro>(stop - start).count();
 
     return duration;
 }
 
-inline std::chrono::duration<double> checkFullDivLogic_unsigned() {
+inline double checkFullDivLogic_unsigned() {
     volatile uint32_t x = 100000001;
 
     auto start = std::chrono::high_resolution_clock::now();
@@ -191,7 +190,7 @@ inline std::chrono::duration<double> checkFullDivLogic_unsigned() {
     }
 
     auto stop = std::chrono::high_resolution_clock::now();
-    auto duration = std::chrono::duration<double, std::micro>(stop - start);
+    auto duration = std::chrono::duration<double, std::micro>(stop - start).count();
 
     return duration;
 }
