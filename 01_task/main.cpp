@@ -7,8 +7,8 @@ int main() {
     const int32_t b = -17;
 
 
-    std::cout << std::bitset<sizeof(int32_t) * 8>(a) << "\n";
-    std::cout << std::bitset<sizeof(int32_t) * 8>(b) << "\n";
+    std::cout << print_bits(a) << "\n";
+    std::cout << print_bits(b) << "\n---\n";
 
     std::cout << (a & b) << "\n";
     std::cout << (a | b) << "\n";
